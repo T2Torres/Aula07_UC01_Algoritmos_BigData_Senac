@@ -4,7 +4,7 @@ META_MINIMA = 700
 media_vendas = []
 total_vendas = []
 
-for i in range(10):
+for i in range(3):
     print(f'\nVENDEDOR {i+1}')
     qtd = int(input('Quantidade de vendas: '))
 
